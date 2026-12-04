@@ -8,3 +8,12 @@ id,scraped_at,crossing_id,crossing_name,trucks_exit_min,trucks_entry_min,cars_ex
 9423,2026-12-04T09:33:00Z,malhowice,Małhowice,,,0,,0,,2026-12-4,9
 9422,2026-12-04T09:33:00Z,medyka,Medyka,780,,0,,180,,2026-12-4,9
 9417,2026-12-04T09:33:00Z,zosin,Zosin,360,,0,,0,,2026-12-4,9
+9429,2026-12-04T20:33:00Z,budomierz,Budomierz,120,,0,,0,,2026-12-4,20
+9427,2026-12-04T20:33:00Z,dolhobyczow,Dołhobyczów,,,,,,,2026-12-4,20
+9425,2026-12-04T20:33:00Z,dorohusk,Dorohusk,1020,,,,0,,2026-12-4,20
+9428,2026-12-04T20:33:00Z,hrebenne,Hrebenne,1620,,0,,0,,2026-12-4,20
+9430,2026-12-04T20:33:00Z,korczowa,Korczowa,1500,,60,,0,,2026-12-4,20
+9433,2026-12-04T20:33:00Z,kroscienko,Krościenko,120,,0,,0,,2026-12-4,20
+9432,2026-12-04T20:33:00Z,malhowice,Małhowice,,,0,,0,,2026-12-4,20
+9431,2026-12-04T20:33:00Z,medyka,Medyka,960,,60,,0,,2026-12-4,20
+9426,2026-12-04T20:33:00Z,zosin,Zosin,120,,0,,0,,2026-12-4,20
