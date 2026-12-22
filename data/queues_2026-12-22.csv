@@ -1,0 +1,10 @@
+id,scraped_at,crossing_id,crossing_name,trucks_exit_min,trucks_entry_min,cars_exit_min,cars_entry_min,buses_exit_min,buses_entry_min,data_timestamp,source_hour
+9807,2026-12-22T06:07:00Z,budomierz,Budomierz,,,,,,,2026-12-22,6
+9805,2026-12-22T06:07:00Z,dolhobyczow,Dołhobyczów,0,,0,,0,,2026-12-22,6
+9803,2026-12-22T06:07:00Z,dorohusk,Dorohusk,,,,,,,2026-12-22,6
+9806,2026-12-22T06:07:00Z,hrebenne,Hrebenne,360,,0,,60,,2026-12-22,6
+9808,2026-12-22T06:07:00Z,korczowa,Korczowa,1080,,60,,0,,2026-12-22,6
+9811,2026-12-22T06:07:00Z,kroscienko,Krościenko,60,,0,,0,,2026-12-22,6
+9810,2026-12-22T06:07:00Z,malhowice,Małhowice,,,0,,0,,2026-12-22,6
+9809,2026-12-22T06:07:00Z,medyka,Medyka,420,,60,,60,,2026-12-22,6
+9804,2026-12-22T06:07:00Z,zosin,Zosin,,,,,,,2026-12-22,6
